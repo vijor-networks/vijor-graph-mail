@@ -1,0 +1,23 @@
+{
+  "name": "@vijor-networks/graph-mail",
+  "version": "1.0.0",
+  "description": "Envío de correo por Microsoft Graph con credenciales de aplicación",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vijor-networks/vijor-graph-mail.git"
+  },
+  "keywords": [
+    "graph-mail",
+    "panama",
+    "vijor-networks"
+  ]
+}
